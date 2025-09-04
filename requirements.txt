@@ -1,0 +1,6 @@
+streamlit
+websockets
+pyautogui
+opencv-python
+numpy
+pillow
